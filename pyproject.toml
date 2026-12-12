@@ -10,7 +10,7 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-  "agnix~=0.65.0",
+  "agnix~=0.66.0",
   "mypy~=2.4.0",
   "pytest~=9.2.0",
   "ruff~=0.17.1",
