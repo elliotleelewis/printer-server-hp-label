@@ -8,14 +8,14 @@ resolution-markers = [
 
 [[package]]
 name = "agnix"
-version = "0.67.1"
+version = "0.68.0"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cb/a7/f5628c8afbc731d85d674caf86b4d6bd225cab5fc57973eede91cbd1c1d9/agnix-0.67.1-py3-none-macosx_11_0_arm64.whl", hash = "sha256:03daec306f030fe60b5cd6e22246d182b3f31f63e4e3f503f16665de58a54c9f", size = 6169644, upload-time = "2026-12-25T16:22:00.974Z" },
-    { url = "https://files.pythonhosted.org/packages/29/e5/ce0a7bcd9c6f862126a9a9f175a98eae03536583f4f6adc3648b87d2e382/agnix-0.67.1-py3-none-manylinux_2_18_aarch64.whl", hash = "sha256:2929ca6989a463fee46f3c1b2e7bc5d1c685994aefb93ba07b9d6d32db328f11", size = 6477727, upload-time = "2026-12-25T16:22:03.05Z" },
-    { url = "https://files.pythonhosted.org/packages/6b/6e/9918be01129dd66d4fbaade70f16ac2177f7ecdc04e6ffc8a1743cbe58fe/agnix-0.67.1-py3-none-manylinux_2_18_x86_64.whl", hash = "sha256:e98d73d46eba5c7f8b7d532fbacf50ab0e9edd0a4ca9ab2c07cf8c3a112829ba", size = 7114763, upload-time = "2026-12-25T16:22:04.66Z" },
-    { url = "https://files.pythonhosted.org/packages/00/19/c62f5972ca158d034e83e82408319162d7b32219f69fa2e7268d6d219f8b/agnix-0.67.1-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:e68472f216ccccb6328c897f20724c2ae4208eae6206b40214239159fd09c139", size = 7170998, upload-time = "2026-12-25T16:22:06.623Z" },
-    { url = "https://files.pythonhosted.org/packages/1e/5d/3af214875e15823293657b3386d153e8df6685f252c92feefa8cbcb3124b/agnix-0.67.1-py3-none-win_amd64.whl", hash = "sha256:019683f45485af21bfb23824a2408bcee0f4685ba82491f7e13e2dca329f6e66", size = 7363304, upload-time = "2026-12-25T16:22:08.025Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/54/8a01463d85719e90157cbe435b03e2aa779ede7733eaae8434cd4a500182/agnix-0.68.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:50be19d94b7dd8921a8aa6c79bd0c5eca3c629ac73bcbbfea4f20c0679391376", size = 6315368, upload-time = "2026-12-27T03:44:19.612Z" },
+    { url = "https://files.pythonhosted.org/packages/cc/4d/18401da54da2816fcf496251c054624efd67a68b5690384e92a2b194d38b/agnix-0.68.0-py3-none-manylinux_2_18_aarch64.whl", hash = "sha256:0b1ad57b6e1c00f845b1ab5cacc36af482e9e8a0238cdd9a79ca85248a337cee", size = 6626728, upload-time = "2026-12-27T03:44:21.115Z" },
+    { url = "https://files.pythonhosted.org/packages/fd/2f/8f5c2b9ac66ab6a71735f9e4738207adb4ccd474afbea65333c0ccea3cc2/agnix-0.68.0-py3-none-manylinux_2_18_x86_64.whl", hash = "sha256:8e00f7bd6dfb0a4c659194ddf223ed91622e27e3ddc21b22f1bb4b7b00d46db7", size = 7271057, upload-time = "2026-12-27T03:44:22.559Z" },
+    { url = "https://files.pythonhosted.org/packages/e4/21/f04b9d6436d17ef6fa9a32e0f0ac5aa327276bc6d31f0cb2edc398c42194/agnix-0.68.0-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:ad34bb00f860630a1fa9e72475c4b49572850cbaadabf4cfa059a4b1a40151ca", size = 7327605, upload-time = "2026-12-27T03:44:24.007Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/74/a3d50dc457b112b0373fc22cab4433ba8acb3e14604ff6c5803ab799b30c/agnix-0.68.0-py3-none-win_amd64.whl", hash = "sha256:224301809a3fb8098cf8142a4c9e154c13488dac43e9014687632fdd30cbe910", size = 7533221, upload-time = "2026-12-27T03:44:25.251Z" },
 ]
 
 [[package]]
@@ -333,7 +333,7 @@ dev = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "agnix", specifier = "~=0.67.0" },
+    { name = "agnix", specifier = "~=0.68.0" },
     { name = "mypy", specifier = "~=2.5.0" },
     { name = "pytest", specifier = "~=9.2.0" },
     { name = "ruff", specifier = "~=0.17.1" },
